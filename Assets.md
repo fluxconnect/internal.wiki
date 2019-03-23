@@ -1,0 +1,1 @@
+Store assets for global share or use (CI-Systems etc.)
